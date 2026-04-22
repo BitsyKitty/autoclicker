@@ -1,7 +1,7 @@
 #Persistent
 return
 
-F1:: ; Toggle key
+F1:: ; Toggle key. Change this to whatever key you'd like if you copy this!
 AutoClick := !AutoClick
 if (AutoClick)
 {
